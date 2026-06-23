@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+
+# PyInstaller build cache
+build/
+*.toc
+*.pyz
+*.pkg
+
+# Local recordings/output
+RealtimeIScatPythonPlugin/recordings/
+recordings/
+*.avi
+*.mp4
+*.png
+*.jpg
+*.jpeg
+dist/
+
+# Local temp
+.tmp/
+temp/
